@@ -1,8 +1,8 @@
 {
-  "version": "0.2.11",
-  "released": "2026-11-14",
-  "url": "https://github.com/Seb4tron/strike-eagle-dtc-releases/releases/download/v0.2.11/strike-eagle-dtc-0.2.11.zip",
-  "page": "https://github.com/Seb4tron/strike-eagle-dtc-releases/releases/tag/v0.2.11",
-  "sha256": "0ac7cc1161ee58ddef6878d5bef1087f7ee1ffd80486dd22cf17009747c0d74f",
-  "notes": "Fuzing options, manual, steerpoint numbering fix, hook 0.2.3"
+  "version": "0.2.12",
+  "released": "2026-12-05",
+  "url": "https://github.com/Seb4tron/strike-eagle-dtc-releases/releases/download/v0.2.12/strike-eagle-dtc-0.2.12.zip",
+  "page": "https://github.com/Seb4tron/strike-eagle-dtc-releases/releases/tag/v0.2.12",
+  "sha256": "96b5103c7ff7c379978641c7203688aafe24aaf62f374e33c019325ff0b36c83",
+  "notes": "Weapon stations drawing, Haack cartridge format, countermeasures, MGRS grid"
 }
